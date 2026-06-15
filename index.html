@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ПЗУ Весна Танушески – Приватна Здравствена Установа</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">
+    <div class="cross">
+      <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round">
+        <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+      </svg>
+    </div>
+    <div class="nav-logo-text">
+      <span>Д-р Весна Танушески</span>
+      <span>ПЗУ · Приватна Ординација</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services">Услуги</a></li>
+    <li><a href="#about">За нас</a></li>
+    <li><a href="#booking">Закажи</a></li>
+    <li><a href="#testimonials">Мислења</a></li>
+    <li><a href="#contact">Контакт</a></li>
+  </ul>
+  <a href="#booking" class="nav-cta">Закажи термин</a>
+  <div class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#services" onclick="closeMobile()">Услуги</a>
+  <a href="#about" onclick="closeMobile()">За нас</a>
+  <a href="#booking" onclick="closeMobile()">Закажи</a>
+  <a href="#testimonials" onclick="closeMobile()">Мислења</a>
+  <a href="#contact" onclick="closeMobile()">Контакт</a>
+  <a href="#booking" class="nav-cta" onclick="closeMobile()">Закажи термин</a>
+</div>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="hero-circle"></div>
+  <div class="hero-inner">
+    <div class="hero-eyebrow">Приватна Здравствена Установа</div>
+    <h1>Вашето здравје е<br>наш <em>приоритет</em></h1>
+    <p>ПЗУ Весна Танушески нуди стручна медицинска грижа во пријатна и доверлива средина. Нашата мисија е вашата здравствена благосостојба — со внимание, стручност и посветеност.</p>
+    <div class="hero-actions">
+      <a href="#booking" class="btn-primary">Закажи преглед</a>
+      <a href="#services" class="btn-outline">Нашите услуги</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num">15+</div>
+        <div class="stat-label">Години искуство</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">2 000+</div>
+        <div class="stat-label">Задоволни пациенти</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">100%</div>
+        <div class="stat-label">Посветеност</div>
+      </div>
+    </div>
+  </div>
+  <!-- heartbeat SVG -->
+  <div class="heartbeat-line">
+    <svg viewBox="0 0 1200 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <polyline points="0,40 80,40 120,40 160,10 200,70 240,10 280,70 320,40 380,40 420,40 460,40 500,40 540,40 580,10 620,70 660,10 700,70 740,40 800,40 900,40 1000,40 1200,40"
+        fill="none" stroke="#3AAFA9" stroke-width="2"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ── SERVICES ── -->
+<section class="services" id="services">
+  <div class="services-header reveal">
+    <div>
+      <div class="section-eyebrow">Медицински услуги</div>
+      <h2 class="section-title">Сеопфатна здравствена заштита</h2>
+    </div>
+    <p class="section-sub">Нудиме широк спектар на медицински услуги за вас и вашето семејство, со современа опрема и стручен пристап.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+        </svg>
+      </div>
+      <h3>Општа медицина</h3>
+      <p>Примарна здравствена заштита, превентивни прегледи и лекување на секојдневни здравствени состојби за пациенти на сите возрасти.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <circle cx="12" cy="12" r="10"/>
+          <path d="M12 8v4l3 3"/>
+        </svg>
+      </div>
+      <h3>Систематски прегледи</h3>
+      <p>Целосни превентивни систематски прегледи за рана детекција на здравствени проблеми и одржување на оптимално здравје.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/>
+          <polyline points="9 22 9 12 15 12 15 22"/>
+        </svg>
+      </div>
+      <h3>Педијатрија</h3>
+      <p>Специјализирана грижа за деца од раѓање до адолесценција — вакцинации, развоен мониторинг и педијатриски прегледи.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+        </svg>
+      </div>
+      <h3>Кардиолошка дијагностика</h3>
+      <p>ЕКГ и основна кардиолошка проценка за навремена детекција на срцеви состојби со упат кон специјалист по потреба.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+          <polyline points="14 2 14 8 20 8"/>
+          <line x1="16" y1="13" x2="8" y2="13"/>
+          <line x1="16" y1="17" x2="8" y2="17"/>
+          <polyline points="10 9 9 9 8 9"/>
+        </svg>
+      </div>
+      <h3>Лабораториска дијагностика</h3>
+      <p>Упати за лабораториски анализи со брзо добивање на резултати и стручна интерпретација од нашиот лекар.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        </svg>
+      </div>
+      <h3>Хронични болести</h3>
+      <p>Следење и управување со хронични состојби — дијабет, хипертензија, тироидни нарушувања и слично, со редовни контроли.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── ABOUT ── -->
+<section class="about" id="about">
+  <div class="about-inner">
+    <div class="about-img-wrap reveal">
+      <div class="about-img-placeholder">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round">
+          <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/>
+          <circle cx="12" cy="7" r="4"/>
+        </svg>
+        <span>Фотографија на д-р Танушески</span>
+      </div>
+      <div class="about-badge">
+        Д-р мед.<br>Весна Танушески<br>
+        <small style="font-weight:400;font-size:.75rem;">Општа медицина</small>
+      </div>
+    </div>
+    <div class="about-content reveal">
+      <div class="section-eyebrow">За ординацијата</div>
+      <h2 class="section-title" style="color:var(--white)">Медицина со срце и стручност</h2>
+      <p class="section-sub">ПЗУ Весна Танушески е приватна здравствена установа основана со цел да им обезбеди на пациентите квалитетна, достапна и персонализирана здравствена грижа.</p>
+      <p class="section-sub" style="margin-top:16px;">Д-р Весна Танушески е лекар со повеќегодишно искуство во областа на општата медицина, посветен на холистички пристап кон здравјето — со фокус не само на симптомите, туку и на целокупната благосостојба на пациентот.</p>
+      <ul class="about-list">
+        <li>Дипломиран доктор по медицина</li>
+        <li>Специјалист по општа медицина</li>
+        <li>Член на Македонскиот лекарски сојуз</li>
+        <li>Редовни едукации и стручни усовршувања</li>
+        <li>Пријатна и доверлива атмосфера за пациентите</li>
+        <li>Брзо и ефикасно закажување на термини</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ── BOOKING ── -->
+<section class="booking" id="booking">
+  <div class="booking-inner">
+    <div class="booking-info reveal">
+      <div class="section-eyebrow">Резервации</div>
+      <h2 class="section-title">Закажи преглед</h2>
+      <p class="section-sub">Пополнете ја формата и ние ќе ве контактираме за потврда на терминот. Или јавете се директно.</p>
+
+      <div style="margin-top: 40px;">
+        <div class="info-block">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.34 1.18 2 2 0 012.33 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.16 6.16l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+            </svg>
+          </div>
+          <div>
+            <h4>Телефон</h4>
+            <p>+389 73 487 522</p>
+          </div>
+        </div>
+        <div class="info-block">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <div>
+            <h4>Адреса</h4>
+            <p>Поликлиника Јане Сандански , Скопје<br>Македонија</p>
+          </div>
+        </div>
+        <div class="info-block">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </div>
+          <div>
+            <h4>E-пошта</h4>
+            <p>pzu.vesnatanuseski@gmail.com</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="booking-form reveal" id="bookingFormWrap">
+      <h3>Нов термин</h3>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Име</label>
+          <input type="text" id="fname" placeholder="Вашето име">
+        </div>
+        <div class="form-group">
+          <label>Презиме</label>
+          <input type="text" id="lname" placeholder="Вашето презиме">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Телефон</label>
+          <input type="tel" id="phone" placeholder="+389 XX XXX XXX">
+        </div>
+        <div class="form-group">
+          <label>E-пошта</label>
+          <input type="email" id="email" placeholder="vasa@email.com">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Тип на преглед</label>
+        <select id="service">
+          <option value="">— Изберете услуга —</option>
+          <option>Општ преглед</option>
+          <option>Систематски преглед</option>
+          <option>Педијатриски преглед</option>
+          <option>ЕКГ / Кардиолошка проценка</option>
+          <option>Хронична болест — контрола</option>
+          <option>Упат за лабораторија</option>
+          <option>Друго</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Датум</label>
+        <input type="date" id="date">
+      </div>
+      <div class="form-group">
+        <label>Посакуван термин</label>
+        <div class="time-slots" id="timeSlots">
+          <div class="time-slot" data-time="08:30">08:30</div>
+          <div class="time-slot" data-time="09:00">09:00</div>
+          <div class="time-slot" data-time="09:30">09:30</div>
+          <div class="time-slot unavailable" data-time="10:00">10:00</div>
+          <div class="time-slot" data-time="10:30">10:30</div>
+          <div class="time-slot" data-time="11:00">11:00</div>
+          <div class="time-slot unavailable" data-time="11:30">11:30</div>
+          <div class="time-slot" data-time="12:00">12:00</div>
+          <div class="time-slot" data-time="14:00">14:00</div>
+          <div class="time-slot" data-time="14:30">14:30</div>
+          <div class="time-slot" data-time="15:00">15:00</div>
+          <div class="time-slot unavailable" data-time="15:30">15:30</div>
+          <div class="time-slot" data-time="16:00">16:00</div>
+          <div class="time-slot" data-time="16:30">16:30</div>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Забелешка (опционално)</label>
+        <textarea id="note" placeholder="Кратко опишете ги вашите симптоми или причина за посетата..."></textarea>
+      </div>
+      <button class="form-submit" id="submitBtn" onclick="submitBooking()">Потврди термин →</button>
+      <div class="success-msg" id="successMsg">
+        <strong>✓ Барањето е примено!</strong>
+        Ќе ве контактираме во рок од неколку часа за потврда на терминот.<br>
+        <span id="confirmDetails" style="margin-top:8px;display:block;font-size:.85rem;color:var(--gray);"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TESTIMONIALS ── -->
+<section class="testimonials" id="testimonials">
+  <div style="text-align:center; max-width:600px; margin:0 auto 8px;" class="reveal">
+    <div class="section-eyebrow" style="justify-content:center;">Мислења на пациенти</div>
+    <h2 class="section-title">Зошто нè избираат</h2>
+  </div>
+  <div class="test-grid">
+    <div class="test-card reveal">
+      <div class="stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <p>Д-р Танушевски е исклучително стручна и внимателна. Секогаш одвои доволно време за да го разбере проблемот и да даде јасни упатства. Топло ја препорачувам!</p>
+      <div class="test-author">
+        <div class="test-avatar">МП</div>
+        <div class="test-author-info">
+          <span>Марија П.</span>
+          <span>Пациент</span>
+        </div>
+      </div>
+    </div>
+    <div class="test-card reveal">
+      <div class="stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <p>Ги водам децата кај д-р Весна веќе 5 години. Пристапот кон децата е прекрасен — стрплив и нежен. Деловниот простор е чист и уреден. Одлична ординација!</p>
+      <div class="test-author">
+        <div class="test-avatar">АС</div>
+        <div class="test-author-info">
+          <span>Александра С.</span>
+          <span>Родител / пациент</span>
+        </div>
+      </div>
+    </div>
+    <div class="test-card reveal">
+      <div class="stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <p>Брзо закажување, минимално чекање и стручен однос. Систематскиот преглед беше детален и добив сите резултати со јасно објаснување. Многу задоволен!</p>
+      <div class="test-author">
+        <div class="test-avatar">ЕМ</div>
+        <div class="test-author-info">
+          <span>Емил М.</span>
+          <span>Пациент</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACT ── -->
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <div class="reveal">
+      <div class="section-eyebrow">Контакт</div>
+      <h2 class="section-title">Дојдете кај нас</h2>
+      <p class="section-sub">Ние сме тука за вас. Јавете се или посетете нè во работните часови.</p>
+      <div class="contact-details">
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.34 1.18 2 2 0 012.33 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.16 6.16l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+            </svg>
+          </div>
+          <div>
+            <h4>Телефон</h4>
+            <p>+389 73 487 522</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <div>
+            <h4>Адреса</h4>
+            <p>Поликлиника Јане Сандански , Скопје<br>Македонија</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </div>
+          <div>
+            <h4>E-пошта</h4>
+            <p>pzu.vesnatanuseski@gmail.com</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="working-hours">
+        <h4>Работно време</h4>
+        <div class="hours-row"><span>Понеделник</span><span>08:00 – 17:00</span></div>
+        <div class="hours-row"><span>Вторник</span><span>08:00 – 17:00</span></div>
+        <div class="hours-row"><span>Среда</span><span>08:00 – 17:00</span></div>
+        <div class="hours-row"><span>Четврток</span><span>08:00 – 17:00</span></div>
+        <div class="hours-row"><span>Петок</span><span>08:00 – 16:00</span></div>
+        <div class="hours-row"><span>Сабота</span><span>09:00 – 13:00</span></div>
+        <div class="hours-row"><span>Недела</span><span class="closed">Затворено</span></div>
+      </div>
+      <div style="margin-top: 24px; padding: 20px; background: rgba(58,175,169,0.10); border-radius: 10px; border: 1px solid rgba(58,175,169,0.2);">
+        <p style="color: rgba(255,255,255,0.60); font-size: .85rem; line-height: 1.6;">
+          <strong style="color: var(--teal);">Итни случаи:</strong> За итни медицински ситуации, ве молиме јавете се на 194 (брза помош) или посетете ја најблиската болница. Нашата ординација нуди прегледи по термин.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <p>© 2026 ПЗУ Весна Танушески · Сите права задржани</p>
+  <div class="footer-links">
+    <a href="#services">Услуги</a>
+    <a href="#booking">Закажи</a>
+    <a href="#contact">Контакт</a>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
